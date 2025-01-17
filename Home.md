@@ -1,2 +1,2 @@
-[Link to Subpage](GettingStarted.md)
+[Getting Started](GettingStarted.md)
 
