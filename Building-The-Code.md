@@ -31,8 +31,13 @@ colcon build --packages-select <package-name>
 Replace `<package-name>` with the actual name of the package you want to build.
 
 ## Notes
-- Ensure that all dependencies are installed before building.
-- If you encounter build errors, check the package dependencies and try rebuilding.
-- Use `colcon clean` before rebuilding if needed.
+- Ensure that all dependencies are installed before building. 
+```bash
+rosdep install -i --from-path src --rosdistro humble -y
+```
+- If the build needs to be cleaned in the /processor directoy run
+```bash
+rm -rf /build /log /install
+```
 
 Happy coding!
