@@ -21,5 +21,13 @@ The process then follows for development as such:
 5. stop container when finished.
 ***
 ## Relevant Commands 
-* Building the Docker Image `$ docker build -t opencv_cuda_for_laptops -f Dockerfile.jetson .`
-* Run the container with file path mounted `$ docker run --rm -it -v /<path to code>/:/workspace opencv_cuda_for_laptops bash`
+* Building the Docker Image
+```bash
+docker build -t opencv_cuda_for_laptops -f Dockerfile.jetson .
+```
+* Run the container with file path mounted
+```bash
+docker run --rm -it -v /<path to code>/:/workspace opencv_cuda_for_laptops bash
+```
+
+### To see more about building the code visit the [Building The Code](https://github.com/The-Drone-Zone/DVEPS-Lite/wiki/Building-The-Code) page.
