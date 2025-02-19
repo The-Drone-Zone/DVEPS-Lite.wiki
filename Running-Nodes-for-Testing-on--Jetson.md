@@ -13,7 +13,7 @@ cd /ssd/repos/seniorDesign/DVEPS-Lite/processor/
 Before running any nodes, you need to source the setup file for the installed ROS 2 package. Replace `<your_workspace>` with the path to your workspace where the package is built.
 
 ```bash
-source <your_workspace>/install/setup.bash
+source . install/setup.bash
 ```
 
 ## Step 3: Run a ROS node
