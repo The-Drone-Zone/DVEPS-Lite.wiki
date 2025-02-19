@@ -40,4 +40,7 @@ rosdep install -i --from-path src --rosdistro humble -y
 rm -rf /build /log /install
 ```
 
+## Running the code
+To run the code please see [Running ROS Nodes](https://github.com/The-Drone-Zone/DVEPS-Lite/wiki/Running-Nodes-for-Testing-on--Jetson)
+
 Happy coding!
