@@ -3,7 +3,7 @@
 ## Navigating to the Processor Directory
 Before building the code, navigate to the appropriate directory:
 ```bash
-cd /processor/
+cd <path-to-repository>/processor/
 ```
 
 ## Sourcing ROS 2 Humble
