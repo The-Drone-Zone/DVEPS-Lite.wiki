@@ -5,7 +5,7 @@ In ROS 2, each node should be run in its own terminal. This allows for better ma
 ## Step 1: Open a new terminal window for each ROS node you want to run.
 Before running the code, navigate to the appropriate directory:
 ```bash
-cd /processor/
+cd /ssd/repos/seniorDesign/DVEPS-Lite/processor/
 ```
 
 ## Step 2: Source the ROS 2 Installation
