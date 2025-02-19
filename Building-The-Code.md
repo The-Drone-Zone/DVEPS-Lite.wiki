@@ -1,18 +1,38 @@
-# ``Build and Run the Project Locally
+# Building the Code
 
-## 1  Navigate to the Root of the Project
-First, make sure you're in the root directory of your project, where the CMakeLists.txt file is located.
+## Navigating to the Processor Directory
+Before building the code, navigate to the appropriate directory:
+```bash
+cd /processor/
+```
 
-## 2 Run CMake to Create the Build Directory and Configure the Project
-To configure the project and create the build directory, run the following command: 
-- `cmake -S . -B build`
+## Sourcing ROS 2 Humble
+Ensure that you have sourced the ROS 2 Humble installation:
+```bash
+source /opt/ros/humble/setup.bash
+```
 
-## 3 Build the Project
-Once the configuration is complete, you can proceed with building the project by running:
-- `cmake --build build`
+## Sourcing the Local Installation
+You also need to source the local installation:
+```bash
+. install/setup.bash
+```
 
-## 4 Run the Executable
-After building, you can run the executable with any necessary command-line arguments:
-./build/<executible-name> <argument-1> <argument-2> <argument...>
+## Building the Packages
+To build all ROS 2 packages in the workspace, run:
+```bash
+colcon build
+```
 
-See the testing page for information how how to run our tests.
+To build a specific package, use:
+```bash
+colcon build --packages-select <package-name>
+```
+Replace `<package-name>` with the actual name of the package you want to build.
+
+## Notes
+- Ensure that all dependencies are installed before building.
+- If you encounter build errors, check the package dependencies and try rebuilding.
+- Use `colcon clean` before rebuilding if needed.
+
+Happy coding!
