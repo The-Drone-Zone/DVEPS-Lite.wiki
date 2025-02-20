@@ -30,7 +30,7 @@ docker build -t opencv_cuda_for_laptops -f Dockerfile.jetson .
 docker run --rm -it -v /<path to code>/:/workspace opencv_cuda_for_laptops bash
 ```
 * Pull the container
-'''bash
+```bash
 docker pull dshay22/opencv_cuda_for_laptops:v3
 ```
 
