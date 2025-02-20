@@ -23,11 +23,11 @@ The process then follows for development as such:
 ## Relevant Commands 
 * Building the Docker Image
 ```bash
-docker build -t opencv_cuda_for_laptops -f Dockerfile.jetson .
+docker build -t dshay22/opencv_cuda_for_laptops:v3 -f Dockerfile.jetson .
 ```
 * Run the container with file path mounted
 ```bash
-docker run --rm -it -v /<path to code>/:/workspace opencv_cuda_for_laptops bash
+docker run --rm -it -v /<path to code>/:/workspace dshay22/opencv_cuda_for_laptops:v3 bash
 ```
 * Pull the container
 ```bash
