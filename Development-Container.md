@@ -34,4 +34,5 @@ docker run --rm -it -v /<path to code>/:/workspace opencv_cuda_for_laptops bash
 docker pull dshay22/opencv_cuda_for_laptops:v3
 ```
 
-### To see more about building the code visit the [Building The Code](https://github.com/The-Drone-Zone/DVEPS-Lite/wiki/Building-The-Code) page.
+### To see more about building the code visit
+[Building the code](https://github.com/The-Drone-Zone/DVEPS-Lite/wiki/Building-The-Code)
