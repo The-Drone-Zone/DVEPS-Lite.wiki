@@ -20,16 +20,16 @@ The process then follows for development as such:
 4. Update more code and compile as needed.
 5. stop container when finished.
 ***
-## Relevant Commands 
+## Relevant Commands (this image name is specific to our project)
 * Building the Docker Image
 ```bash
 docker build -t dshay22/opencv_cuda_for_laptops:v3 -f Dockerfile.jetson .
 ```
-* Run the container with file path mounted
+* Run the container with file path mounted (this image/container is specific to our project)
 ```bash
 docker run --rm -it -v /<path to code>/:/workspace dshay22/opencv_cuda_for_laptops:v3 bash
 ```
-* Pull the container
+* Pull the image (this image is specific to our project)
 ```bash
 docker pull dshay22/opencv_cuda_for_laptops:v3
 ```
